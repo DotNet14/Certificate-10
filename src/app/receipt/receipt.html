@@ -93,44 +93,42 @@
             <table class="table-container">
                 <thead class="table-header">
                     <tr>
-                        <th colspan="2">Paid Fees</th>
-                        <th colspan="2" dir="rtl" lang="ar">الرسوم املدفوعة</th>
+                        <th colspan="3">Paid Fees</th>
+                        <th colspan="3" dir="rtl" lang="ar">الرسوم املدفوعة</th>
                     </tr>
                 </thead>
                 <tbody class="table-body">
                     <tr>
-                        <td>Advertisement fee</td>
-                        <td colspan="2" class="wrap text-center">500</td>
-                        <td dir="rtl" lang="ar">رسم اعلان</td>
+                        <td>_Var_FeesEN_Var_</td>
+                        <td colspan="4" class="wrap text-center">_Var_Amount_Var_</td>
+                        <td dir="rtl" lang="ar">_Var_FeesAR_Var_</td>
                     </tr>
                     <tr>
-                        <td>Electronic service fee</td>
-                        <td colspan="2" class="wrap text-center">20</td>
-                        <td dir="rtl" lang="ar">رسوم الخدمة اإللكرتونية</td>
+                        <td>_Var_FeesEN_Var_</td>
+                        <td colspan="4" class="wrap text-center">_Var_Amount_Var_</td>
+                        <td dir="rtl" lang="ar">_Var_FeesAR_Var_</td>
                     </tr>
                     <tr>
-                        <td>Electronic Payment Fees</td>
-                        <td colspan="2" class="wrap text-center">9.38</td>
-                        <td dir="rtl" lang="ar">رسوم الدفع اإللكرتوين</td>
+                        <td>_Var_FeesEN_Var_</td>
+                        <td colspan="4" class="wrap text-center">_Var_Amount_Var_</td>
+                        <td dir="rtl" lang="ar">_Var_FeesAR_Var_</td>
                     </tr>
                     <tr>
-                        <td>Other Fees</td>
-                        <td colspan="2" class="wrap text-center">5.82</td>
-                        <td dir="rtl" lang="ar">رسوم أخرى</td>
+                        <td>_Var_FeesEN_Var_</td>
+                        <td colspan="4" class="wrap text-center">_Var_Amount_Var_</td>
+                        <td dir="rtl" lang="ar">_Var_FeesAR_Var_</td>
                     </tr>
                     <tr>
                         <td>Total Amount</td>
-                        <td colspan="2" class="wrap text-center">_Var_TotalAmount_Var_</td>
+                        <td colspan="4" class="wrap text-center">_Var_TotalAmount_Var_</td>
                         <td dir="rtl" lang="ar">املبلغ الكى</td>
                     </tr>
                     <tr>
                         <td>Payment method</td>
-                        <td colspan="2" class="wrap text-center">_Var_PaymentMethod_Var_</td>
-                        <td dir="rtl" lang="ar"></td>
-                    </tr>
-                    <tr>
+                        <td class="wrap text-center">_Var_PaymentMethod_Var_</td>
+                        <td dir="rtl" lang="ar">طريقة الدفع</td>
                         <td>POS number</td>
-                        <td colspan="2" class="wrap text-center">_Var_POSNumber_Var_</td>
+                        <td class="wrap text-center">_Var_POSNumber_Var_</td>
                         <td dir="rtl" lang="ar">رقم نقطة البيع</td>
                     </tr>
                 </tbody>
@@ -141,35 +139,31 @@
 
     <div class="footer-layout">
         <!-- Left: QR Code Box -->
-        <table class="footer-table">
-            <tr>
-                <td rowspan="4" class="Qr_code">
-                    <img src="_Var_QRCode_Var_" alt="QR Code" height="80">
-                </td>
-                <td>Print Date</td>
-                <td>_Var_PrintDate_Var_</td>
-                <td dir="rtl">تاريخ الطباعة</td>
-            </tr>
-            <tr>
-                <td>Payment <br> Voucher No</td>
-                <td>_Var_PaymentVoucher_Var_</td>
-                <td dir="rtl">رقم إيصال الدفع</td>
-            </tr>
-            <tr>
-                <td>Payment <br> Receipt</td>
-                <td>_Var_URNcode_Var_</td>
-                <td dir="rtl">ايصال الدفع</td>
-            </tr>
-            <tr>
-                <td>Employee name</td>
-                <td>_Var_GeneratedBy_Var_</td>
-                <td dir="rtl">اصم الموظف</td>
-            </tr>
+        <table class="table-container" style="margin-top: 0 !important;">
+            <tbody class="footer-table-footer">
+                <tr>
+                    <td>Print Date</td>
+                    <td class="wrap text-center">_Var_PrintDate_var_</td>
+                    <td dir="rtl" lang="ar">تاريخ الطباعة</td>
+                    <td>Payment <br> Voucher No</td>
+                    <td class="wrap text-center">_Var_PaymentVoucherNo_Var_</td>
+                    <td dir="rtl" lang="ar">رقم إيصال الدفع</td>
+                </tr>
+                <tr>
+                    <td>Payment Receipt</td>
+                    <td class="wrap text-center">_Var_URNcode_Var_</td>
+                    <td dir="rtl" lang="ar">ايصال الدفع</td>
+                    <td>Employee name</td>
+                    <td class="wrap text-center">_Var_GeneratedBy_Var_</td>
+                    <td dir="rtl" lang="ar">اسم الموظف</td>
+                </tr>
+            </tbody>
         </table>
         <div class="footer-text">
             <p dir="rtl" lang="ar">هذه الوثيقة هي وثيقة الكترونيةلا تحتاج الي توقيعوختم ويمكن مراجعةدائرة التنمية
                 الاقتصادية للتأكدمن صحتها</p>
-            <p>This is a certified e-document issued without signature by the Department of Economic Development in Umm
+            <p>This is a certified e-document issued without signature by the Department of Economic Development in
+                Umm
                 Al <br>
                 Quwain. Kindly scan the barcode to verify the certificate.
             </p>
